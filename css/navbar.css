@@ -36,7 +36,7 @@
 
 /* ==========================================================================
    Logo Rule
-   Strict compliance: Use /assets/CAPTIV_NEW_BLACK.png, display tightly at ~44px
+   6th Year Anniversary Edition: /assets/CAPTIV_6TH_ANNIVERSARY.png
    ========================================================================== */
 .nav-brand {
   display: flex;
@@ -44,16 +44,20 @@
   text-decoration: none;
   flex-shrink: 0;
   height: 100%;
-  padding-right: 28px;
+  padding-right: 24px;
 }
 
 .nav-logo-img {
-  height: 44px;
+  height: 54px;
   width: auto;
-  max-width: 220px;
+  max-width: 210px;
   object-fit: contain;
   object-position: left center;
-  transition: transform var(--transition-fast);
+  transition: transform var(--transition-fast), height var(--transition-normal);
+}
+
+.site-header.scrolled .nav-logo-img {
+  height: 46px;
 }
 
 .nav-brand:hover .nav-logo-img {
@@ -609,9 +613,9 @@
     height: auto !important;
   }
   .nav-logo-img {
-    height: 26px !important;
+    height: 36px !important;
     width: auto !important;
-    max-width: 115px !important;
+    max-width: 145px !important;
     object-fit: contain !important;
   }
   .nav-actions {
@@ -686,8 +690,8 @@
     padding: 0 8px !important;
   }
   .nav-logo-img {
-    height: 23px !important;
-    max-width: 98px !important;
+    height: 32px !important;
+    max-width: 120px !important;
   }
   .nav-actions {
     gap: 5px !important;

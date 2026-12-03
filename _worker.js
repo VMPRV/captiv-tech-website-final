@@ -270,7 +270,7 @@ export default {
     .wrapper { width: 100%; table-layout: fixed; background-color: #f1f5f9; padding: 32px 16px; }
     .main { max-width: 600px; margin: 0 auto; background-color: #ffffff; border-radius: 12px; overflow: hidden; border: 1px solid #e2e8f0; box-shadow: 0 4px 14px rgba(0, 56, 144, 0.06); }
     .header { padding: 32px 36px 24px 36px; border-bottom: 2px solid #003890; text-align: left; background: #ffffff; }
-    .logo { height: 32px; width: auto; display: block; }
+    .logo { height: 46px; width: auto; display: block; }
     .content { padding: 32px 36px; font-size: 15px; color: #334155; }
     .content p { margin: 0 0 16px 0; }
     .status-card { background: #f8fafc; border-left: 4px solid #003890; border-radius: 6px; padding: 14px 18px; margin: 24px 0; font-size: 14px; border: 1px solid #e2e8f0; border-left-width: 4px; }
@@ -285,7 +285,7 @@ export default {
   <div class="wrapper">
     <div class="main">
       <div class="header">
-        <img src="https://captiv-tech-website-final.whitedevilthalapathy.workers.dev/assets/CAPTIV_NEW_BLACK.png" alt="CAPTIV Techno Solutions" class="logo" />
+        <img src="https://captiv-tech-website-final.whitedevilthalapathy.workers.dev/assets/CAPTIV_6TH_ANNIVERSARY.png" alt="CAPTIV Techno Solutions — 6th Anniversary" class="logo" />
       </div>
       <div class="content">
         <p><strong>${candidateGreeting}</strong></p>
@@ -343,7 +343,7 @@ export default {
     .wrapper { width: 100%; table-layout: fixed; background-color: #f1f5f9; padding: 32px 16px; }
     .main { max-width: 600px; margin: 0 auto; background-color: #ffffff; border-radius: 12px; overflow: hidden; border: 1px solid #e2e8f0; box-shadow: 0 4px 14px rgba(0, 56, 144, 0.06); }
     .header { padding: 28px 36px 20px 36px; border-bottom: 2px solid #003890; text-align: left; background: #ffffff; }
-    .logo { height: 32px; width: auto; display: block; }
+    .logo { height: 46px; width: auto; display: block; }
     .badge { display: inline-block; background: #eff6ff; color: #003890; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; padding: 4px 10px; border-radius: 4px; margin-top: 10px; border: 1px solid #bfdbfe; }
     .content { padding: 32px 36px; font-size: 15px; color: #334155; }
     .content p { margin: 0 0 16px 0; }
@@ -360,7 +360,7 @@ export default {
   <div class="wrapper">
     <div class="main">
       <div class="header">
-        <img src="https://captiv-tech-website-final.whitedevilthalapathy.workers.dev/assets/CAPTIV_NEW_BLACK.png" alt="CAPTIV Techno Solutions" class="logo" />
+        <img src="https://captiv-tech-website-final.whitedevilthalapathy.workers.dev/assets/CAPTIV_6TH_ANNIVERSARY.png" alt="CAPTIV Techno Solutions — 6th Anniversary" class="logo" />
         <div class="badge">Careers Recruitment Notification</div>
       </div>
       <div class="content">
