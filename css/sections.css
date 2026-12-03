@@ -2081,9 +2081,9 @@ textarea.form-input {
 }
 
 .footer-logo-img {
-  height: 52px;
+  height: 70px;
   width: auto;
-  max-width: 220px;
+  max-width: 260px;
   object-fit: contain;
   margin-bottom: 14px;
   display: block;
@@ -2690,7 +2690,7 @@ textarea.form-input {
     padding-right: 0;
   }
   .footer-logo-img {
-    height: 44px;
+    height: 58px;
   }
   .footer-tagline {
     font-size: 0.9rem;
